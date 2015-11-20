@@ -1,1 +1,6 @@
-This project contains code from an analysis done on the WordNet English database.  In all, 180K sentences are extracted from WordNet.  There are approximately 120K sentences directly from the definition of each word and 60K glossary sentences, which cover a wide range of Human utterances.
+This project contains code from an analysis done on the WordNet English database. 
+
+Original project link:
+https://sourceforge.net/projects/sequencetree/
+
+
